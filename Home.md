@@ -1,5 +1,6 @@
 # 重要な機能
-## HoYoLabアカウント連携(ToDo)
+## [HoYoLabアカウント連携](https://github.com/Misaki0331/Genshin-Checker/wiki/HoYoLab%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E9%80%A3%E6%90%BA%E6%96%B9%E6%B3%95)
+リアルタイムノート・旅人手帳・戦績情報など、アカウント内のデータを参照するのに必要です。
 
 ## データのバックアップ及び移行(ToDo)
 
