@@ -4,7 +4,7 @@
 
 ## データのバックアップ及び移行(ToDo)
 
-## 旅人通帳のデータ更新(ToDo)
+## [旅人通帳のデータ更新](https://github.com/Misaki0331/Genshin-Checker/wiki/%E6%97%85%E4%BA%BA%E9%80%9A%E5%B8%B3%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0)
 
 # 主な機能
 ## 戦績情報(ToDo)
